@@ -1,0 +1,5851 @@
+[
+  {
+    "scenario": 1,
+    "malware": "Neris",
+    "capture": "CTU-Malware-Capture-Botnet-42",
+    "comportement": "IRC, spam, click-fraud",
+    "file": "s01_neris.binetflow",
+    "flows_total": 2121527,
+    "flows_reseau_surveille": 2118078,
+    "internal_hosts": 1074,
+    "botnet_flows": 40552,
+    "cc_flows": 309,
+    "botnet_share_pct": 1.9115,
+    "activity": {
+      "Spam": 8347,
+      "DNS": 29144,
+      "Tentatives": 1763,
+      "Web": 946,
+      "Autre": 41,
+      "C2": 309,
+      "Flood ICMP": 2
+    },
+    "infected_hosts": [
+      "147.32.84.165"
+    ],
+    "c2_channels": [
+      {
+        "host": "147.32.84.165",
+        "remote": "173.192.170.88",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 217
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "31.192.109.167",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 47
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "213.246.53.125",
+        "proto": "tcp",
+        "port": "5296",
+        "flows": 9
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.167.116.133",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 5
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.4",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 4
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "222.88.205.195",
+        "proto": "tcp",
+        "port": "443",
+        "flows": 3
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.177.120.254",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 3
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.150.114.216",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 3
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "58.42.247.143",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "217.34.4.225",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.94",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "202.112.126.218",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "221.207.141.60",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.86",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "218.189.208.34",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "58.42.247.165",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "184.106.213.57",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.15",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.92",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "60.173.109.42",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      }
+    ],
+    "host_details": [
+      {
+        "host": "147.32.84.165",
+        "botnet_flows": 40552,
+        "cc_flows": 309,
+        "cc_remotes": [
+          "173.192.170.88",
+          "184.106.213.57",
+          "202.112.126.218",
+          "213.246.53.125",
+          "217.34.4.225",
+          "218.189.208.34",
+          "221.207.141.60",
+          "222.88.205.195",
+          "31.192.109.167",
+          "58.42.247.143",
+          "58.42.247.165",
+          "60.173.109.42",
+          "61.150.114.216",
+          "61.167.116.133",
+          "61.17.216.15",
+          "61.17.216.4",
+          "61.17.216.86",
+          "61.17.216.92",
+          "61.17.216.94",
+          "61.177.120.254"
+        ],
+        "cc_remotes_found": [
+          "173.192.170.88",
+          "213.246.53.125",
+          "31.192.109.167"
+        ],
+        "cc_remotes_found_direct": [
+          "173.192.170.88",
+          "213.246.53.125",
+          "31.192.109.167"
+        ],
+        "rules": [
+          "canal dedie"
+        ],
+        "volume_rank": 4,
+        "volume_flows": 40663,
+        "delay_s": -39.6
+      }
+    ],
+    "beacon_examples": [
+      {
+        "host": "147.32.84.171",
+        "remote": "203.219.132.1",
+        "proto": "tcp",
+        "port": "45899",
+        "flows": 29,
+        "cv": 0.218,
+        "period_s": 396.5,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.194",
+        "remote": "112.219.212.229",
+        "proto": "tcp",
+        "port": "18942",
+        "flows": 22,
+        "cv": 0.373,
+        "period_s": 76.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.194",
+        "remote": "119.197.169.16",
+        "proto": "tcp",
+        "port": "13388",
+        "flows": 21,
+        "cv": 0.241,
+        "period_s": 89.5,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "190.254.219.35",
+        "proto": "tcp",
+        "port": "16883",
+        "flows": 20,
+        "cv": 0.212,
+        "period_s": 189.7,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.194",
+        "remote": "195.241.159.175",
+        "proto": "tcp",
+        "port": "15137",
+        "flows": 12,
+        "cv": 0.204,
+        "period_s": 373.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.171",
+        "remote": "46.246.146.114",
+        "proto": "tcp",
+        "port": "40072",
+        "flows": 11,
+        "cv": 0.339,
+        "period_s": 348.2,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.171",
+        "remote": "218.212.5.206",
+        "proto": "tcp",
+        "port": "33576",
+        "flows": 11,
+        "cv": 0.196,
+        "period_s": 372.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.124",
+        "remote": "79.78.80.231",
+        "proto": "udp",
+        "port": "55302",
+        "flows": 11,
+        "cv": 0.051,
+        "period_s": 886.5,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.124",
+        "remote": "113.9.136.198",
+        "proto": "udp",
+        "port": "1170",
+        "flows": 10,
+        "cv": 0.321,
+        "period_s": 866.4,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.171",
+        "remote": "213.149.167.82",
+        "proto": "tcp",
+        "port": "50301",
+        "flows": 10,
+        "cv": 0.238,
+        "period_s": 359.2,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.124",
+        "remote": "31.147.131.122",
+        "proto": "udp",
+        "port": "54247",
+        "flows": 9,
+        "cv": 0.38,
+        "period_s": 881.5,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.124",
+        "remote": "84.30.161.25",
+        "proto": "udp",
+        "port": "30326",
+        "flows": 9,
+        "cv": 0.054,
+        "period_s": 883.0,
+        "rule": "beacon",
+        "is_c2": false
+      }
+    ],
+    "dedicated_examples": [
+      {
+        "host": "147.32.86.20",
+        "remote": "188.138.84.239",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 5435,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "87.98.230.229",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 3539,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.172",
+        "remote": "80.239.242.252",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1883,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "76.13.114.90",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1834,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "80.239.207.156",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1429,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "193.93.174.21",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1420,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.89",
+        "remote": "90.183.101.168",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1143,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.87.252",
+        "remote": "95.173.214.101",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 896,
+        "rule": "canal dedie",
+        "is_c2": false
+      }
+    ],
+    "dedicated_hits": [
+      {
+        "host": "147.32.84.165",
+        "remote": "173.192.170.88",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 261,
+        "rule": "canal dedie",
+        "is_c2": true
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "31.192.109.167",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 47,
+        "rule": "canal dedie",
+        "is_c2": true
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "213.246.53.125",
+        "proto": "tcp",
+        "port": "5296",
+        "flows": 9,
+        "rule": "canal dedie",
+        "is_c2": true
+      }
+    ],
+    "dedicated_top_hosts": [
+      {
+        "host": "147.32.84.171",
+        "channels": 248,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.59",
+        "channels": 231,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.124",
+        "channels": 187,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.229",
+        "channels": 45,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.194",
+        "channels": 26,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.165",
+        "channels": 11,
+        "infected": true
+      }
+    ],
+    "flood": {
+      "147.32.86.96": [
+        {
+          "remote": "147.32.87.38",
+          "flows": 235
+        },
+        {
+          "remote": "147.32.87.49",
+          "flows": 240
+        },
+        {
+          "remote": "147.32.87.29",
+          "flows": 245
+        },
+        {
+          "remote": "147.32.87.52",
+          "flows": 275
+        },
+        {
+          "remote": "147.32.87.2",
+          "flows": 182
+        },
+        {
+          "remote": "147.32.87.54",
+          "flows": 230
+        },
+        {
+          "remote": "147.32.87.51",
+          "flows": 230
+        },
+        {
+          "remote": "147.32.87.5",
+          "flows": 151
+        }
+      ],
+      "147.32.87.249": [
+        {
+          "remote": "147.32.87.13",
+          "flows": 568
+        },
+        {
+          "remote": "147.32.87.38",
+          "flows": 280
+        },
+        {
+          "remote": "147.32.87.54",
+          "flows": 275
+        },
+        {
+          "remote": "147.32.87.11",
+          "flows": 555
+        },
+        {
+          "remote": "147.32.87.5",
+          "flows": 165
+        },
+        {
+          "remote": "147.32.87.2",
+          "flows": 123
+        },
+        {
+          "remote": "147.32.87.4",
+          "flows": 181
+        },
+        {
+          "remote": "147.32.87.49",
+          "flows": 310
+        },
+        {
+          "remote": "147.32.87.48",
+          "flows": 275
+        },
+        {
+          "remote": "147.32.87.52",
+          "flows": 312
+        },
+        {
+          "remote": "147.32.87.3",
+          "flows": 89
+        }
+      ],
+      "147.32.87.1": [
+        {
+          "remote": "147.32.87.48",
+          "flows": 125
+        },
+        {
+          "remote": "147.32.87.2",
+          "flows": 96
+        }
+      ],
+      "147.32.86.92": [
+        {
+          "remote": "213.29.198.144",
+          "flows": 114
+        }
+      ],
+      "147.32.84.19": [
+        {
+          "remote": "147.32.87.5",
+          "flows": 113
+        },
+        {
+          "remote": "147.32.87.27",
+          "flows": 107
+        }
+      ],
+      "147.32.84.59": [
+        {
+          "remote": "147.32.80.9",
+          "flows": 996
+        }
+      ]
+    },
+    "scan_examples": {
+      "147.32.84.59": [
+        {
+          "proto": "udp",
+          "port": "6881",
+          "destinations": 1891,
+          "flows": 1959
+        },
+        {
+          "proto": "udp",
+          "port": "443",
+          "destinations": 309,
+          "flows": 318
+        },
+        {
+          "proto": "udp",
+          "port": "35691",
+          "destinations": 44,
+          "flows": 52
+        }
+      ],
+      "147.32.85.124": [
+        {
+          "proto": "udp",
+          "port": "6881",
+          "destinations": 120,
+          "flows": 221
+        },
+        {
+          "proto": "udp",
+          "port": "16001",
+          "destinations": 160,
+          "flows": 253
+        },
+        {
+          "proto": "udp",
+          "port": "51413",
+          "destinations": 229,
+          "flows": 315
+        }
+      ],
+      "147.32.86.194": [
+        {
+          "proto": "udp",
+          "port": "16001",
+          "destinations": 50,
+          "flows": 52
+        },
+        {
+          "proto": "udp",
+          "port": "51413",
+          "destinations": 82,
+          "flows": 82
+        }
+      ]
+    },
+    "p2p": {
+      "147.32.85.124": [
+        {
+          "port": "58828",
+          "peers": 158
+        },
+        {
+          "port": "58843",
+          "peers": 159
+        },
+        {
+          "port": "58820",
+          "peers": 129
+        },
+        {
+          "port": "58821",
+          "peers": 44
+        },
+        {
+          "port": "58826",
+          "peers": 63
+        },
+        {
+          "port": "58851",
+          "peers": 33
+        },
+        {
+          "port": "58845",
+          "peers": 37
+        },
+        {
+          "port": "58898",
+          "peers": 150
+        },
+        {
+          "port": "58822",
+          "peers": 37
+        },
+        {
+          "port": "58899",
+          "peers": 84
+        },
+        {
+          "port": "58872",
+          "peers": 136
+        },
+        {
+          "port": "58900",
+          "peers": 71
+        },
+        {
+          "port": "58896",
+          "peers": 92
+        },
+        {
+          "port": "58901",
+          "peers": 123
+        },
+        {
+          "port": "58878",
+          "peers": 146
+        },
+        {
+          "port": "58884",
+          "peers": 44
+        },
+        {
+          "port": "58942",
+          "peers": 32
+        },
+        {
+          "port": "58917",
+          "peers": 112
+        },
+        {
+          "port": "58929",
+          "peers": 87
+        },
+        {
+          "port": "58870",
+          "peers": 48
+        },
+        {
+          "port": "58979",
+          "peers": 61
+        },
+        {
+          "port": "58986",
+          "peers": 73
+        },
+        {
+          "port": "58890",
+          "peers": 247
+        },
+        {
+          "port": "58945",
+          "peers": 60
+        },
+        {
+          "port": "58938",
+          "peers": 76
+        },
+        {
+          "port": "58815",
+          "peers": 82
+        },
+        {
+          "port": "58910",
+          "peers": 335
+        },
+        {
+          "port": "58889",
+          "peers": 39
+        },
+        {
+          "port": "58883",
+          "peers": 186
+        },
+        {
+          "port": "58985",
+          "peers": 66
+        },
+        {
+          "port": "58951",
+          "peers": 32
+        },
+        {
+          "port": "58879",
+          "peers": 50
+        },
+        {
+          "port": "58926",
+          "peers": 61
+        },
+        {
+          "port": "58961",
+          "peers": 41
+        },
+        {
+          "port": "58975",
+          "peers": 55
+        },
+        {
+          "port": "58955",
+          "peers": 35
+        },
+        {
+          "port": "58865",
+          "peers": 53
+        },
+        {
+          "port": "58953",
+          "peers": 39
+        },
+        {
+          "port": "58811",
+          "peers": 138
+        },
+        {
+          "port": "58797",
+          "peers": 48
+        },
+        {
+          "port": "58908",
+          "peers": 140
+        },
+        {
+          "port": "58847",
+          "peers": 41
+        },
+        {
+          "port": "58850",
+          "peers": 32
+        },
+        {
+          "port": "58930",
+          "peers": 42
+        },
+        {
+          "port": "58812",
+          "peers": 31
+        },
+        {
+          "port": "58800",
+          "peers": 92
+        },
+        {
+          "port": "58958",
+          "peers": 71
+        },
+        {
+          "port": "58957",
+          "peers": 34
+        },
+        {
+          "port": "58805",
+          "peers": 52
+        },
+        {
+          "port": "58918",
+          "peers": 78
+        },
+        {
+          "port": "58934",
+          "peers": 43
+        },
+        {
+          "port": "58959",
+          "peers": 45
+        },
+        {
+          "port": "58919",
+          "peers": 62
+        },
+        {
+          "port": "58954",
+          "peers": 76
+        },
+        {
+          "port": "58895",
+          "peers": 30
+        },
+        {
+          "port": "58956",
+          "peers": 62
+        },
+        {
+          "port": "58813",
+          "peers": 43
+        },
+        {
+          "port": "58856",
+          "peers": 66
+        },
+        {
+          "port": "58855",
+          "peers": 95
+        },
+        {
+          "port": "58913",
+          "peers": 151
+        },
+        {
+          "port": "58857",
+          "peers": 61
+        },
+        {
+          "port": "58969",
+          "peers": 32
+        }
+      ],
+      "147.32.86.208": [
+        {
+          "port": "35969",
+          "peers": 50
+        }
+      ],
+      "147.32.85.84": [
+        {
+          "port": "13716",
+          "peers": 288
+        }
+      ],
+      "147.32.85.56": [
+        {
+          "port": "44076",
+          "peers": 380
+        }
+      ],
+      "147.32.85.26": [
+        {
+          "port": "60764",
+          "peers": 414
+        }
+      ],
+      "147.32.86.44": [
+        {
+          "port": "10966",
+          "peers": 141
+        }
+      ],
+      "147.32.86.200": [
+        {
+          "port": "30591",
+          "peers": 164
+        }
+      ],
+      "147.32.85.5": [
+        {
+          "port": "21857",
+          "peers": 576
+        }
+      ],
+      "147.32.86.186": [
+        {
+          "port": "1643",
+          "peers": 311
+        }
+      ],
+      "147.32.86.99": [
+        {
+          "port": "56214",
+          "peers": 180
+        }
+      ],
+      "147.32.85.2": [
+        {
+          "port": "31604",
+          "peers": 188
+        }
+      ],
+      "147.32.84.111": [
+        {
+          "port": "48922",
+          "peers": 42
+        }
+      ],
+      "147.32.86.58": [
+        {
+          "port": "48784",
+          "peers": 131
+        }
+      ],
+      "147.32.86.140": [
+        {
+          "port": "31629",
+          "peers": 177
+        }
+      ],
+      "147.32.85.123": [
+        {
+          "port": "60607",
+          "peers": 542
+        }
+      ],
+      "147.32.84.59": [
+        {
+          "port": "13226",
+          "peers": 112
+        },
+        {
+          "port": "13274",
+          "peers": 117
+        },
+        {
+          "port": "13300",
+          "peers": 203
+        },
+        {
+          "port": "43087",
+          "peers": 904
+        },
+        {
+          "port": "13329",
+          "peers": 188
+        },
+        {
+          "port": "13608",
+          "peers": 319
+        }
+      ],
+      "147.32.86.179": [
+        {
+          "port": "58675",
+          "peers": 761
+        }
+      ]
+    },
+    "fp_examples": [
+      {
+        "host": "147.32.84.103",
+        "flows": 33,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.111",
+        "flows": 2614,
+        "rules": [
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.84.118",
+        "flows": 3918,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.130",
+        "flows": 2032,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.166",
+        "flows": 1531,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.170",
+        "flows": 14721,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.171",
+        "flows": 29563,
+        "rules": [
+          "beacon",
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.181",
+        "flows": 2777,
+        "rules": [
+          "canal dedie"
+        ]
+      }
+    ],
+    "top_volume": [
+      {
+        "host": "147.32.84.229",
+        "flows": 934565,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.138",
+        "flows": 381809,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 213820,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.165",
+        "flows": 40663,
+        "infected": true
+      },
+      {
+        "host": "147.32.85.25",
+        "flows": 35412,
+        "infected": false
+      }
+    ],
+    "evaluation_units": {
+      "host": "Hote interne du prefixe 147.32.0.0/16 observe dans la capture.",
+      "host_positive": "L'hote apparait dans au moins un flux From-Botnet.",
+      "host_predicted": "L'hote declenche au moins une des cinq regles.",
+      "c2_channel": "Couple (hote interne, destination) d'un flux sortant, ou couple present dans un libelle -CC.",
+      "c2_positive": "Le couple apparait dans un flux From-Botnet dont le libelle contient -CC.",
+      "c2_predicted": "Le couple est retenu par le beacon ou par le canal dedie. Le pair-a-pair et le flood ICMP ne comptent pas.",
+      "c2_destination": "Adresse de destination, tous hotes confondus. Mesure secondaire : un vrai C2 vu depuis le mauvais hote compterait encore."
+    },
+    "host_confusion": {
+      "tp": 1,
+      "fp": 61,
+      "tn": 1012,
+      "fn": 0,
+      "precision": 0.0161,
+      "recall": 1.0,
+      "specificity": 0.9432,
+      "f1": 0.0317,
+      "accuracy": 0.9432,
+      "universe": 1074,
+      "missed": []
+    },
+    "c2_confusion": {
+      "tp": 3,
+      "fp": 850,
+      "tn": 109386,
+      "fn": 17,
+      "precision": 0.0035,
+      "recall": 0.15,
+      "specificity": 0.9923,
+      "f1": 0.0069,
+      "accuracy": 0.9921,
+      "universe": 110256,
+      "missed": [
+        {
+          "host": "147.32.84.165",
+          "remote": "184.106.213.57",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "202.112.126.218",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "217.34.4.225",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "218.189.208.34",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "221.207.141.60",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "222.88.205.195",
+          "flows": 3
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "58.42.247.143",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "58.42.247.165",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "60.173.109.42",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.150.114.216",
+          "flows": 3
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.167.116.133",
+          "flows": 5
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.15",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.4",
+          "flows": 4
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.86",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.92",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.94",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.177.120.254",
+          "flows": 3
+        }
+      ]
+    },
+    "c2_destination_confusion": {
+      "tp": 3,
+      "fp": 850,
+      "tn": 89303,
+      "fn": 17,
+      "precision": 0.0035,
+      "recall": 0.15,
+      "specificity": 0.9906,
+      "f1": 0.0069,
+      "accuracy": 0.9904,
+      "universe": 90173,
+      "missed": [
+        "184.106.213.57",
+        "202.112.126.218",
+        "217.34.4.225",
+        "218.189.208.34",
+        "221.207.141.60",
+        "222.88.205.195",
+        "58.42.247.143",
+        "58.42.247.165",
+        "60.173.109.42",
+        "61.150.114.216",
+        "61.167.116.133",
+        "61.17.216.15",
+        "61.17.216.4",
+        "61.17.216.86",
+        "61.17.216.92",
+        "61.17.216.94",
+        "61.177.120.254"
+      ]
+    },
+    "rules": {
+      "beacon": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 0,
+          "fp": 4,
+          "tn": 1069,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9963,
+          "f1": 0.0,
+          "accuracy": 0.9953,
+          "universe": 1074,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 31,
+          "tn": 110205,
+          "fn": 20,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9997,
+          "f1": 0.0,
+          "accuracy": 0.9995,
+          "universe": 110256,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "173.192.170.88",
+              "flows": 217
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "184.106.213.57",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "202.112.126.218",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "213.246.53.125",
+              "flows": 9
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "217.34.4.225",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "218.189.208.34",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "221.207.141.60",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "222.88.205.195",
+              "flows": 3
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "31.192.109.167",
+              "flows": 47
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "58.42.247.143",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "58.42.247.165",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "60.173.109.42",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.150.114.216",
+              "flows": 3
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.167.116.133",
+              "flows": 5
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.15",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.4",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.86",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.92",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.94",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.177.120.254",
+              "flows": 3
+            }
+          ]
+        }
+      },
+      "canal_dedie": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 1,
+          "fp": 51,
+          "tn": 1022,
+          "fn": 0,
+          "precision": 0.0192,
+          "recall": 1.0,
+          "specificity": 0.9525,
+          "f1": 0.0377,
+          "accuracy": 0.9525,
+          "universe": 1074,
+          "missed": []
+        },
+        "c2_channel": {
+          "tp": 3,
+          "fp": 850,
+          "tn": 109386,
+          "fn": 17,
+          "precision": 0.0035,
+          "recall": 0.15,
+          "specificity": 0.9923,
+          "f1": 0.0069,
+          "accuracy": 0.9921,
+          "universe": 110256,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "184.106.213.57",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "202.112.126.218",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "217.34.4.225",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "218.189.208.34",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "221.207.141.60",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "222.88.205.195",
+              "flows": 3
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "58.42.247.143",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "58.42.247.165",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "60.173.109.42",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.150.114.216",
+              "flows": 3
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.167.116.133",
+              "flows": 5
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.15",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.4",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.86",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.92",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.94",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.177.120.254",
+              "flows": 3
+            }
+          ]
+        }
+      },
+      "pair_a_pair": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 17,
+          "tn": 1056,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9842,
+          "f1": 0.0,
+          "accuracy": 0.9832,
+          "universe": 1074,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      },
+      "flood_icmp": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 6,
+          "tn": 1067,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9944,
+          "f1": 0.0,
+          "accuracy": 0.9935,
+          "universe": 1074,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      },
+      "scan": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 1070,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9972,
+          "f1": 0.0,
+          "accuracy": 0.9963,
+          "universe": 1074,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      }
+    },
+    "sensitivity": {
+      "note": "Un seul seuil varie a la fois. Les autres conditions restent celles du dispositif evalue. Mesure sur les memes scenarios : ce n'est pas une validation independante, et aucun seuil n'est retenu d'apres ce balayage.",
+      "beacon_cv": [
+        {
+          "cv_max": 0.2,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.3,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 21,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.4,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 31,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.5,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 42,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.6,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 57,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.8,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.3333
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 155,
+            "fn": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_web_min_flows": [
+        {
+          "web_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 65,
+            "fn": 0,
+            "precision": 0.0152,
+            "recall": 1.0,
+            "f1": 0.0299
+          },
+          "c2_channel": {
+            "tp": 3,
+            "fp": 1076,
+            "fn": 17,
+            "precision": 0.0028,
+            "recall": 0.15,
+            "f1": 0.0055
+          }
+        },
+        {
+          "web_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 59,
+            "fn": 0,
+            "precision": 0.0167,
+            "recall": 1.0,
+            "f1": 0.0328
+          },
+          "c2_channel": {
+            "tp": 3,
+            "fp": 915,
+            "fn": 17,
+            "precision": 0.0033,
+            "recall": 0.15,
+            "f1": 0.0064
+          }
+        },
+        {
+          "web_min_flows": 30,
+          "current": true,
+          "host": {
+            "tp": 1,
+            "fp": 51,
+            "fn": 0,
+            "precision": 0.0192,
+            "recall": 1.0,
+            "f1": 0.0377
+          },
+          "c2_channel": {
+            "tp": 3,
+            "fp": 850,
+            "fn": 17,
+            "precision": 0.0035,
+            "recall": 0.15,
+            "f1": 0.0069
+          }
+        },
+        {
+          "web_min_flows": 50,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 48,
+            "fn": 0,
+            "precision": 0.0204,
+            "recall": 1.0,
+            "f1": 0.04
+          },
+          "c2_channel": {
+            "tp": 2,
+            "fp": 786,
+            "fn": 18,
+            "precision": 0.0025,
+            "recall": 0.1,
+            "f1": 0.005
+          }
+        },
+        {
+          "web_min_flows": 100,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 41,
+            "fn": 0,
+            "precision": 0.0238,
+            "recall": 1.0,
+            "f1": 0.0465
+          },
+          "c2_channel": {
+            "tp": 2,
+            "fp": 741,
+            "fn": 18,
+            "precision": 0.0027,
+            "recall": 0.1,
+            "f1": 0.0052
+          }
+        }
+      ],
+      "dedicated_other_min_flows": [
+        {
+          "other_min_flows": 4,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 66,
+            "fn": 0,
+            "precision": 0.0149,
+            "recall": 1.0,
+            "f1": 0.0294
+          },
+          "c2_channel": {
+            "tp": 5,
+            "fp": 4794,
+            "fn": 15,
+            "precision": 0.001,
+            "recall": 0.25,
+            "f1": 0.0021
+          }
+        },
+        {
+          "other_min_flows": 6,
+          "current": true,
+          "host": {
+            "tp": 1,
+            "fp": 51,
+            "fn": 0,
+            "precision": 0.0192,
+            "recall": 1.0,
+            "f1": 0.0377
+          },
+          "c2_channel": {
+            "tp": 3,
+            "fp": 850,
+            "fn": 17,
+            "precision": 0.0035,
+            "recall": 0.15,
+            "f1": 0.0069
+          }
+        },
+        {
+          "other_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 38,
+            "fn": 0,
+            "precision": 0.0256,
+            "recall": 1.0,
+            "f1": 0.05
+          },
+          "c2_channel": {
+            "tp": 2,
+            "fp": 524,
+            "fn": 18,
+            "precision": 0.0038,
+            "recall": 0.1,
+            "f1": 0.0073
+          }
+        },
+        {
+          "other_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 36,
+            "fn": 0,
+            "precision": 0.027,
+            "recall": 1.0,
+            "f1": 0.0526
+          },
+          "c2_channel": {
+            "tp": 2,
+            "fp": 370,
+            "fn": 18,
+            "precision": 0.0054,
+            "recall": 0.1,
+            "f1": 0.0102
+          }
+        }
+      ],
+      "p2p_min_peers": [
+        {
+          "min_peers": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 17,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 30,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 17,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 50,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 16,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 100,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ],
+      "icmp_min_flows": [
+        {
+          "min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 40,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 80,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 500,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ],
+      "scan_min_destinations": [
+        {
+          "min_destinations": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 40,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 80,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ]
+    },
+    "metrics": {
+      "infected_hosts": 1,
+      "alerted_hosts": 62,
+      "c2_alerted_hosts": 58,
+      "host_recall": 1.0,
+      "host_precision": 0.0161,
+      "c2_host_recall": 1.0,
+      "c2_host_precision": 0.0172,
+      "c2_channel_recall": 0.15,
+      "c2_channel_recall_direct": 0.15,
+      "c2_channel_precision": 0.0003,
+      "c2_direct_precision": 0.0035,
+      "c2_flow_recall_direct": 0.8835,
+      "false_positive_hosts": 61,
+      "false_positive_c2_hosts": 57,
+      "beacon_pairs": 31,
+      "dedicated_pairs": 853,
+      "dedicated_hosts": 52,
+      "rejected_web_beacon_hosts": 8,
+      "rejected_rare_hosts": 28,
+      "p2p_pairs": 9632,
+      "p2p_hosts": 17,
+      "scan_hosts": 3,
+      "flood_hosts": 6,
+      "beacon_hosts": 4,
+      "beacon_web_hosts": 8,
+      "rare_hosts": 28
+    }
+  },
+  {
+    "scenario": 5,
+    "malware": "Virut",
+    "capture": "CTU-Malware-Capture-Botnet-46",
+    "comportement": "HTTP, spam, tentatives de connexion",
+    "file": "s05_virut.binetflow",
+    "flows_total": 129832,
+    "flows_reseau_surveille": 129556,
+    "internal_hosts": 591,
+    "botnet_flows": 901,
+    "cc_flows": 24,
+    "botnet_share_pct": 0.694,
+    "activity": {
+      "DNS": 52,
+      "Web": 165,
+      "Tentatives": 422,
+      "C2": 24,
+      "Spam": 219,
+      "Autre": 19
+    },
+    "infected_hosts": [
+      "147.32.84.165"
+    ],
+    "c2_channels": [
+      {
+        "host": "147.32.84.165",
+        "remote": "91.220.0.52",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 11
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "94.63.150.63",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 7
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "184.106.213.57",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 2
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.150.114.216",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "74.3.164.222",
+        "proto": "tcp",
+        "port": "443",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "61.17.216.4",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "217.34.4.225",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      }
+    ],
+    "host_details": [
+      {
+        "host": "147.32.84.165",
+        "botnet_flows": 901,
+        "cc_flows": 24,
+        "cc_remotes": [
+          "184.106.213.57",
+          "217.34.4.225",
+          "61.150.114.216",
+          "61.17.216.4",
+          "74.3.164.222",
+          "91.220.0.52",
+          "94.63.150.63"
+        ],
+        "cc_remotes_found": [],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "beacon",
+          "canal dedie"
+        ],
+        "volume_rank": 16,
+        "volume_flows": 911,
+        "delay_s": 104.5
+      }
+    ],
+    "beacon_examples": [
+      {
+        "host": "147.32.84.134",
+        "remote": "109.123.211.195",
+        "proto": "tcp",
+        "port": "8950",
+        "flows": 11,
+        "cv": 0.179,
+        "period_s": 20.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "157.24.2.203",
+        "proto": "tcp",
+        "port": "445",
+        "flows": 8,
+        "cv": 0.0,
+        "period_s": 210.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "60.190.223.75",
+        "proto": "tcp",
+        "port": "88",
+        "flows": 6,
+        "cv": 0.005,
+        "period_s": 26.0,
+        "rule": "beacon",
+        "is_c2": false
+      }
+    ],
+    "dedicated_examples": [
+      {
+        "host": "147.32.84.59",
+        "remote": "76.13.114.90",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1060,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "188.138.84.239",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 590,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "87.98.230.229",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 374,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "46.4.36.120",
+        "proto": "tcp",
+        "port": "443",
+        "flows": 275,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.40",
+        "remote": "195.96.224.7",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 236,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "212.117.171.138",
+        "proto": "tcp",
+        "port": "65500",
+        "flows": 181,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "193.93.174.21",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 152,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "80.239.207.156",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 152,
+        "rule": "canal dedie",
+        "is_c2": false
+      }
+    ],
+    "dedicated_hits": [],
+    "dedicated_top_hosts": [
+      {
+        "host": "147.32.84.59",
+        "channels": 14,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.171",
+        "channels": 5,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.20",
+        "channels": 4,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.165",
+        "channels": 3,
+        "infected": true
+      },
+      {
+        "host": "147.32.84.134",
+        "channels": 1,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.123",
+        "channels": 1,
+        "infected": false
+      }
+    ],
+    "flood": {},
+    "scan_examples": {
+      "147.32.84.118": [
+        {
+          "proto": "udp",
+          "port": "6881",
+          "destinations": 59,
+          "flows": 67
+        }
+      ]
+    },
+    "p2p": {
+      "147.32.86.44": [
+        {
+          "port": "10966",
+          "peers": 32
+        }
+      ],
+      "147.32.87.238": [
+        {
+          "port": "39371",
+          "peers": 111
+        }
+      ],
+      "147.32.84.118": [
+        {
+          "port": "1151",
+          "peers": 147
+        },
+        {
+          "port": "1150",
+          "peers": 135
+        }
+      ],
+      "147.32.84.111": [
+        {
+          "port": "48922",
+          "peers": 135
+        }
+      ],
+      "147.32.85.84": [
+        {
+          "port": "13716",
+          "peers": 47
+        }
+      ],
+      "147.32.86.183": [
+        {
+          "port": "51246",
+          "peers": 42
+        }
+      ],
+      "147.32.86.179": [
+        {
+          "port": "58675",
+          "peers": 50
+        }
+      ],
+      "147.32.86.155": [
+        {
+          "port": "12093",
+          "peers": 30
+        }
+      ],
+      "147.32.86.165": [
+        {
+          "port": "12114",
+          "peers": 40
+        }
+      ],
+      "147.32.85.56": [
+        {
+          "port": "44076",
+          "peers": 45
+        }
+      ],
+      "147.32.85.26": [
+        {
+          "port": "60764",
+          "peers": 100
+        }
+      ],
+      "147.32.85.5": [
+        {
+          "port": "21857",
+          "peers": 30
+        }
+      ],
+      "147.32.86.186": [
+        {
+          "port": "1643",
+          "peers": 35
+        }
+      ]
+    },
+    "fp_examples": [
+      {
+        "host": "147.32.84.111",
+        "flows": 464,
+        "rules": [
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.84.118",
+        "flows": 4392,
+        "rules": [
+          "scan",
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.84.134",
+        "flows": 1118,
+        "rules": [
+          "beacon",
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.164",
+        "flows": 1731,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.171",
+        "flows": 427,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 22211,
+        "rules": [
+          "beacon",
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.85.26",
+        "flows": 946,
+        "rules": [
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.85.40",
+        "flows": 604,
+        "rules": [
+          "canal dedie"
+        ]
+      }
+    ],
+    "top_volume": [
+      {
+        "host": "147.32.84.229",
+        "flows": 37487,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 22211,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.138",
+        "flows": 20230,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.118",
+        "flows": 4392,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.25",
+        "flows": 3931,
+        "infected": false
+      }
+    ],
+    "evaluation_units": {
+      "host": "Hote interne du prefixe 147.32.0.0/16 observe dans la capture.",
+      "host_positive": "L'hote apparait dans au moins un flux From-Botnet.",
+      "host_predicted": "L'hote declenche au moins une des cinq regles.",
+      "c2_channel": "Couple (hote interne, destination) d'un flux sortant, ou couple present dans un libelle -CC.",
+      "c2_positive": "Le couple apparait dans un flux From-Botnet dont le libelle contient -CC.",
+      "c2_predicted": "Le couple est retenu par le beacon ou par le canal dedie. Le pair-a-pair et le flood ICMP ne comptent pas.",
+      "c2_destination": "Adresse de destination, tous hotes confondus. Mesure secondaire : un vrai C2 vu depuis le mauvais hote compterait encore."
+    },
+    "host_confusion": {
+      "tp": 1,
+      "fp": 24,
+      "tn": 566,
+      "fn": 0,
+      "precision": 0.04,
+      "recall": 1.0,
+      "specificity": 0.9593,
+      "f1": 0.0769,
+      "accuracy": 0.9594,
+      "universe": 591,
+      "missed": []
+    },
+    "c2_confusion": {
+      "tp": 0,
+      "fp": 38,
+      "tn": 15789,
+      "fn": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9976,
+      "f1": 0.0,
+      "accuracy": 0.9972,
+      "universe": 15834,
+      "missed": [
+        {
+          "host": "147.32.84.165",
+          "remote": "184.106.213.57",
+          "flows": 2
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "217.34.4.225",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.150.114.216",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "61.17.216.4",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "74.3.164.222",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "91.220.0.52",
+          "flows": 11
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "94.63.150.63",
+          "flows": 7
+        }
+      ]
+    },
+    "c2_destination_confusion": {
+      "tp": 0,
+      "fp": 38,
+      "tn": 13664,
+      "fn": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9972,
+      "f1": 0.0,
+      "accuracy": 0.9967,
+      "universe": 13709,
+      "missed": [
+        "184.106.213.57",
+        "217.34.4.225",
+        "61.150.114.216",
+        "61.17.216.4",
+        "74.3.164.222",
+        "91.220.0.52",
+        "94.63.150.63"
+      ]
+    },
+    "rules": {
+      "beacon": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 1,
+          "fp": 2,
+          "tn": 588,
+          "fn": 0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "specificity": 0.9966,
+          "f1": 0.5,
+          "accuracy": 0.9966,
+          "universe": 591,
+          "missed": []
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 15824,
+          "fn": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9998,
+          "f1": 0.0,
+          "accuracy": 0.9994,
+          "universe": 15834,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "184.106.213.57",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "217.34.4.225",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.150.114.216",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.4",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "74.3.164.222",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "91.220.0.52",
+              "flows": 11
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "94.63.150.63",
+              "flows": 7
+            }
+          ]
+        }
+      },
+      "canal_dedie": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 1,
+          "fp": 15,
+          "tn": 575,
+          "fn": 0,
+          "precision": 0.0625,
+          "recall": 1.0,
+          "specificity": 0.9746,
+          "f1": 0.1176,
+          "accuracy": 0.9746,
+          "universe": 591,
+          "missed": []
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 38,
+          "tn": 15789,
+          "fn": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9976,
+          "f1": 0.0,
+          "accuracy": 0.9972,
+          "universe": 15834,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "184.106.213.57",
+              "flows": 2
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "217.34.4.225",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.150.114.216",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "61.17.216.4",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "74.3.164.222",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "91.220.0.52",
+              "flows": 11
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "94.63.150.63",
+              "flows": 7
+            }
+          ]
+        }
+      },
+      "pair_a_pair": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 13,
+          "tn": 577,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.978,
+          "f1": 0.0,
+          "accuracy": 0.9763,
+          "universe": 591,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      },
+      "flood_icmp": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 590,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "f1": null,
+          "accuracy": 0.9983,
+          "universe": 591,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      },
+      "scan": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 589,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9983,
+          "f1": 0.0,
+          "accuracy": 0.9966,
+          "universe": 591,
+          "missed": [
+            "147.32.84.165"
+          ]
+        },
+        "c2_channel": null
+      }
+    },
+    "sensitivity": {
+      "note": "Un seul seuil varie a la fois. Les autres conditions restent celles du dispositif evalue. Mesure sur les memes scenarios : ce n'est pas une validation independante, et aucun seuil n'est retenu d'apres ce balayage.",
+      "beacon_cv": [
+        {
+          "cv_max": 0.2,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.3333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.3,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.3333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.4,
+          "current": true,
+          "host": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.3333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.5,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.6,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.8,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_web_min_flows": [
+        {
+          "web_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0435,
+            "recall": 1.0,
+            "f1": 0.0833
+          },
+          "c2_channel": {
+            "tp": 1,
+            "fp": 88,
+            "fn": 6,
+            "precision": 0.0112,
+            "recall": 0.1429,
+            "f1": 0.0208
+          }
+        },
+        {
+          "web_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 17,
+            "fn": 0,
+            "precision": 0.0556,
+            "recall": 1.0,
+            "f1": 0.1053
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 55,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 30,
+          "current": true,
+          "host": {
+            "tp": 1,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.0625,
+            "recall": 1.0,
+            "f1": 0.1176
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 50,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 11,
+            "fn": 0,
+            "precision": 0.0833,
+            "recall": 1.0,
+            "f1": 0.1538
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 30,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 100,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.1111,
+            "recall": 1.0,
+            "f1": 0.2
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 23,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_other_min_flows": [
+        {
+          "other_min_flows": 4,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 17,
+            "fn": 0,
+            "precision": 0.0556,
+            "recall": 1.0,
+            "f1": 0.1053
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 51,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 6,
+          "current": true,
+          "host": {
+            "tp": 1,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.0625,
+            "recall": 1.0,
+            "f1": 0.1176
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 13,
+            "fn": 0,
+            "precision": 0.0714,
+            "recall": 1.0,
+            "f1": 0.1333
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 11,
+            "fn": 0,
+            "precision": 0.0833,
+            "recall": 1.0,
+            "f1": 0.1538
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 24,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "p2p_min_peers": [
+        {
+          "min_peers": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 15,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 30,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 13,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 50,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 100,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        }
+      ],
+      "icmp_min_flows": [
+        {
+          "min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 40,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 80,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 500,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        }
+      ],
+      "scan_min_destinations": [
+        {
+          "min_destinations": 20,
+          "current": false,
+          "host": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 40,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 80,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        }
+      ]
+    },
+    "metrics": {
+      "infected_hosts": 1,
+      "alerted_hosts": 25,
+      "c2_alerted_hosts": 25,
+      "host_recall": 1.0,
+      "host_precision": 0.04,
+      "c2_host_recall": 1.0,
+      "c2_host_precision": 0.04,
+      "c2_channel_recall": 0.0,
+      "c2_channel_recall_direct": 0.0,
+      "c2_channel_precision": 0.0,
+      "c2_direct_precision": 0.0,
+      "c2_flow_recall_direct": 0.0,
+      "false_positive_hosts": 24,
+      "false_positive_c2_hosts": 24,
+      "beacon_pairs": 3,
+      "dedicated_pairs": 38,
+      "dedicated_hosts": 16,
+      "rejected_web_beacon_hosts": 6,
+      "rejected_rare_hosts": 7,
+      "p2p_pairs": 972,
+      "p2p_hosts": 13,
+      "scan_hosts": 1,
+      "flood_hosts": 0,
+      "beacon_hosts": 3,
+      "beacon_web_hosts": 6,
+      "rare_hosts": 7
+    }
+  },
+  {
+    "scenario": 11,
+    "malware": "Rbot",
+    "capture": "CTU-Malware-Capture-Botnet-52",
+    "comportement": "IRC et inondation ICMP",
+    "file": "s11_rbot.binetflow",
+    "flows_total": 107251,
+    "flows_reseau_surveille": 107008,
+    "internal_hosts": 477,
+    "botnet_flows": 8164,
+    "cc_flows": 2,
+    "botnet_share_pct": 7.6121,
+    "activity": {
+      "DNS": 12,
+      "Web": 3,
+      "Tentatives": 3,
+      "C2": 2,
+      "Autre": 1,
+      "Flood ICMP": 8143
+    },
+    "infected_hosts": [
+      "147.32.84.165",
+      "147.32.84.191",
+      "147.32.84.192"
+    ],
+    "c2_channels": [
+      {
+        "host": "147.32.84.192",
+        "remote": "78.40.125.4",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      },
+      {
+        "host": "147.32.84.191",
+        "remote": "216.155.130.130",
+        "proto": "tcp",
+        "port": "6667",
+        "flows": 1
+      }
+    ],
+    "host_details": [
+      {
+        "host": "147.32.84.165",
+        "botnet_flows": 4151,
+        "cc_flows": 0,
+        "cc_remotes": [],
+        "cc_remotes_found": [],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "flood ICMP"
+        ],
+        "volume_rank": 5,
+        "volume_flows": 4222,
+        "delay_s": 318.4
+      },
+      {
+        "host": "147.32.84.191",
+        "botnet_flows": 4006,
+        "cc_flows": 1,
+        "cc_remotes": [
+          "216.155.130.130"
+        ],
+        "cc_remotes_found": [],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "flood ICMP"
+        ],
+        "volume_rank": 6,
+        "volume_flows": 4077,
+        "delay_s": 213.1
+      },
+      {
+        "host": "147.32.84.192",
+        "botnet_flows": 7,
+        "cc_flows": 1,
+        "cc_remotes": [
+          "78.40.125.4"
+        ],
+        "cc_remotes_found": [],
+        "cc_remotes_found_direct": [],
+        "rules": [],
+        "volume_rank": 68,
+        "volume_flows": 80,
+        "delay_s": null
+      }
+    ],
+    "beacon_examples": [
+      {
+        "host": "147.32.84.59",
+        "remote": "81.171.72.12",
+        "proto": "tcp",
+        "port": "3653",
+        "flows": 32,
+        "cv": 0.0,
+        "period_s": 30.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "123.237.200.175",
+        "proto": "tcp",
+        "port": "62653",
+        "flows": 9,
+        "cv": 0.333,
+        "period_s": 73.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "120.17.97.134",
+        "proto": "tcp",
+        "port": "27720",
+        "flows": 8,
+        "cv": 0.351,
+        "period_s": 88.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "175.197.5.126",
+        "proto": "tcp",
+        "port": "39329",
+        "flows": 6,
+        "cv": 0.196,
+        "period_s": 162.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "112.139.46.184",
+        "proto": "tcp",
+        "port": "11684",
+        "flows": 6,
+        "cv": 0.117,
+        "period_s": 174.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.118",
+        "remote": "189.114.229.133",
+        "proto": "tcp",
+        "port": "16883",
+        "flows": 6,
+        "cv": 0.025,
+        "period_s": 126.3,
+        "rule": "beacon",
+        "is_c2": false
+      }
+    ],
+    "dedicated_examples": [
+      {
+        "host": "147.32.84.59",
+        "remote": "76.13.114.90",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 568,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "188.138.84.239",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 322,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "87.98.230.229",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 201,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "80.239.207.156",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 83,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "193.93.174.21",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 83,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.186",
+        "remote": "217.77.163.138",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 61,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.122",
+        "remote": "193.52.101.240",
+        "proto": "tcp",
+        "port": "443",
+        "flows": 54,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "194.228.44.198",
+        "proto": "tcp",
+        "port": "443",
+        "flows": 49,
+        "rule": "canal dedie",
+        "is_c2": false
+      }
+    ],
+    "dedicated_hits": [],
+    "dedicated_top_hosts": [
+      {
+        "host": "147.32.84.59",
+        "channels": 13,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.20",
+        "channels": 4,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.26",
+        "channels": 2,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.122",
+        "channels": 1,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.186",
+        "channels": 1,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.118",
+        "channels": 1,
+        "infected": false
+      }
+    ],
+    "flood": {
+      "147.32.84.164": [
+        {
+          "remote": "147.32.96.69",
+          "flows": 2089
+        }
+      ],
+      "147.32.84.191": [
+        {
+          "remote": "147.32.96.69",
+          "flows": 3999
+        }
+      ],
+      "147.32.96.69": [
+        {
+          "remote": "147.32.84.191",
+          "flows": 243
+        },
+        {
+          "remote": "147.32.84.165",
+          "flows": 243
+        }
+      ],
+      "147.32.84.165": [
+        {
+          "remote": "147.32.96.69",
+          "flows": 4144
+        }
+      ]
+    },
+    "scan_examples": {
+      "147.32.84.59": [
+        {
+          "proto": "udp",
+          "port": "16001",
+          "destinations": 44,
+          "flows": 44
+        }
+      ],
+      "147.32.84.118": [
+        {
+          "proto": "udp",
+          "port": "6881",
+          "destinations": 94,
+          "flows": 94
+        }
+      ]
+    },
+    "p2p": {
+      "147.32.84.59": [
+        {
+          "port": "22602",
+          "peers": 150
+        },
+        {
+          "port": "43087",
+          "peers": 335
+        },
+        {
+          "port": "19175",
+          "peers": 102
+        },
+        {
+          "port": "63550",
+          "peers": 203
+        },
+        {
+          "port": "19181",
+          "peers": 68
+        }
+      ],
+      "147.32.87.238": [
+        {
+          "port": "39371",
+          "peers": 40
+        }
+      ],
+      "147.32.86.114": [
+        {
+          "port": "51546",
+          "peers": 35
+        }
+      ],
+      "147.32.85.118": [
+        {
+          "port": "19498",
+          "peers": 33
+        }
+      ],
+      "147.32.84.94": [
+        {
+          "port": "7103",
+          "peers": 37
+        }
+      ]
+    },
+    "fp_examples": [
+      {
+        "host": "147.32.84.118",
+        "flows": 1840,
+        "rules": [
+          "scan",
+          "beacon",
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.164",
+        "flows": 2119,
+        "rules": [
+          "flood ICMP"
+        ]
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 14894,
+        "rules": [
+          "scan",
+          "beacon",
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.84.94",
+        "flows": 757,
+        "rules": [
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.85.118",
+        "flows": 189,
+        "rules": [
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.85.24",
+        "flows": 666,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.85.26",
+        "flows": 693,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.86.114",
+        "flows": 468,
+        "rules": [
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      }
+    ],
+    "top_volume": [
+      {
+        "host": "147.32.84.229",
+        "flows": 25999,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 14894,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.138",
+        "flows": 14779,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.116",
+        "flows": 12346,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.165",
+        "flows": 4222,
+        "infected": true
+      }
+    ],
+    "evaluation_units": {
+      "host": "Hote interne du prefixe 147.32.0.0/16 observe dans la capture.",
+      "host_positive": "L'hote apparait dans au moins un flux From-Botnet.",
+      "host_predicted": "L'hote declenche au moins une des cinq regles.",
+      "c2_channel": "Couple (hote interne, destination) d'un flux sortant, ou couple present dans un libelle -CC.",
+      "c2_positive": "Le couple apparait dans un flux From-Botnet dont le libelle contient -CC.",
+      "c2_predicted": "Le couple est retenu par le beacon ou par le canal dedie. Le pair-a-pair et le flood ICMP ne comptent pas.",
+      "c2_destination": "Adresse de destination, tous hotes confondus. Mesure secondaire : un vrai C2 vu depuis le mauvais hote compterait encore."
+    },
+    "host_confusion": {
+      "tp": 2,
+      "fp": 14,
+      "tn": 460,
+      "fn": 1,
+      "precision": 0.125,
+      "recall": 0.6667,
+      "specificity": 0.9705,
+      "f1": 0.2105,
+      "accuracy": 0.9686,
+      "universe": 477,
+      "missed": [
+        "147.32.84.192"
+      ]
+    },
+    "c2_confusion": {
+      "tp": 0,
+      "fp": 25,
+      "tn": 15561,
+      "fn": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9984,
+      "f1": 0.0,
+      "accuracy": 0.9983,
+      "universe": 15588,
+      "missed": [
+        {
+          "host": "147.32.84.191",
+          "remote": "216.155.130.130",
+          "flows": 1
+        },
+        {
+          "host": "147.32.84.192",
+          "remote": "78.40.125.4",
+          "flows": 1
+        }
+      ]
+    },
+    "c2_destination_confusion": {
+      "tp": 0,
+      "fp": 25,
+      "tn": 13777,
+      "fn": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9982,
+      "f1": 0.0,
+      "accuracy": 0.998,
+      "universe": 13804,
+      "missed": [
+        "216.155.130.130",
+        "78.40.125.4"
+      ]
+    },
+    "rules": {
+      "beacon": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 0,
+          "fp": 2,
+          "tn": 472,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9958,
+          "f1": 0.0,
+          "accuracy": 0.9895,
+          "universe": 477,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 6,
+          "tn": 15580,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9996,
+          "f1": 0.0,
+          "accuracy": 0.9995,
+          "universe": 15588,
+          "missed": [
+            {
+              "host": "147.32.84.191",
+              "remote": "216.155.130.130",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.192",
+              "remote": "78.40.125.4",
+              "flows": 1
+            }
+          ]
+        }
+      },
+      "canal_dedie": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 0,
+          "fp": 9,
+          "tn": 465,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.981,
+          "f1": 0.0,
+          "accuracy": 0.9748,
+          "universe": 477,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 25,
+          "tn": 15561,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9984,
+          "f1": 0.0,
+          "accuracy": 0.9983,
+          "universe": 15588,
+          "missed": [
+            {
+              "host": "147.32.84.191",
+              "remote": "216.155.130.130",
+              "flows": 1
+            },
+            {
+              "host": "147.32.84.192",
+              "remote": "78.40.125.4",
+              "flows": 1
+            }
+          ]
+        }
+      },
+      "pair_a_pair": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 5,
+          "tn": 469,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9895,
+          "f1": 0.0,
+          "accuracy": 0.9832,
+          "universe": 477,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": null
+      },
+      "flood_icmp": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 2,
+          "fp": 2,
+          "tn": 472,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.6667,
+          "specificity": 0.9958,
+          "f1": 0.5714,
+          "accuracy": 0.9937,
+          "universe": 477,
+          "missed": [
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": null
+      },
+      "scan": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 2,
+          "tn": 472,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9958,
+          "f1": 0.0,
+          "accuracy": 0.9895,
+          "universe": 477,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": null
+      }
+    },
+    "sensitivity": {
+      "note": "Un seul seuil varie a la fois. Les autres conditions restent celles du dispositif evalue. Mesure sur les memes scenarios : ce n'est pas une validation independante, et aucun seuil n'est retenu d'apres ce balayage.",
+      "beacon_cv": [
+        {
+          "cv_max": 0.2,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.3,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.4,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.5,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.6,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.8,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_web_min_flows": [
+        {
+          "web_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 16,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 42,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 10,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 30,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 25,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 50,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 100,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 18,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_other_min_flows": [
+        {
+          "other_min_flows": 4,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 45,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 6,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 25,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 16,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 13,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "p2p_min_peers": [
+        {
+          "min_peers": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 12,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 30,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 50,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 100,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ],
+      "icmp_min_flows": [
+        {
+          "min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.2857,
+            "recall": 0.6667,
+            "f1": 0.4
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 40,
+          "current": false,
+          "host": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.4,
+            "recall": 0.6667,
+            "f1": 0.5
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 80,
+          "current": true,
+          "host": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.5,
+            "recall": 0.6667,
+            "f1": 0.5714
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 200,
+          "current": false,
+          "host": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.5,
+            "recall": 0.6667,
+            "f1": 0.5714
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 500,
+          "current": false,
+          "host": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667
+          },
+          "c2_channel": null
+        }
+      ],
+      "scan_min_destinations": [
+        {
+          "min_destinations": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 40,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 80,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ]
+    },
+    "metrics": {
+      "infected_hosts": 3,
+      "alerted_hosts": 16,
+      "c2_alerted_hosts": 12,
+      "host_recall": 0.6667,
+      "host_precision": 0.125,
+      "c2_host_recall": 0.0,
+      "c2_host_precision": 0.0,
+      "c2_channel_recall": 0.0,
+      "c2_channel_recall_direct": 0.0,
+      "c2_channel_precision": 0.0,
+      "c2_direct_precision": 0.0,
+      "c2_flow_recall_direct": 0.0,
+      "false_positive_hosts": 14,
+      "false_positive_c2_hosts": 12,
+      "beacon_pairs": 6,
+      "dedicated_pairs": 25,
+      "dedicated_hosts": 9,
+      "rejected_web_beacon_hosts": 7,
+      "rejected_rare_hosts": 5,
+      "p2p_pairs": 984,
+      "p2p_hosts": 5,
+      "scan_hosts": 2,
+      "flood_hosts": 4,
+      "beacon_hosts": 2,
+      "beacon_web_hosts": 7,
+      "rare_hosts": 5
+    }
+  },
+  {
+    "scenario": 12,
+    "malware": "NSIS.ay",
+    "capture": "CTU-Malware-Capture-Botnet-53",
+    "comportement": "communication pair-a-pair",
+    "file": "s12_nsis.binetflow",
+    "flows_total": 325471,
+    "flows_reseau_surveille": 324678,
+    "internal_hosts": 752,
+    "botnet_flows": 2168,
+    "cc_flows": 25,
+    "botnet_share_pct": 0.6661,
+    "activity": {
+      "DNS": 210,
+      "Web": 352,
+      "Tentatives": 729,
+      "Flood ICMP": 16,
+      "Autre": 836,
+      "C2": 25
+    },
+    "infected_hosts": [
+      "147.32.84.165",
+      "147.32.84.191",
+      "147.32.84.192"
+    ],
+    "c2_channels": [
+      {
+        "host": "147.32.84.165",
+        "remote": "222.160.227.154",
+        "proto": "udp",
+        "port": "32234",
+        "flows": 5
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "95.65.17.47",
+        "proto": "udp",
+        "port": "32234",
+        "flows": 4
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "91.188.37.153",
+        "proto": "udp",
+        "port": "32234",
+        "flows": 4
+      },
+      {
+        "host": "147.32.84.192",
+        "remote": "69.104.66.134",
+        "proto": "udp",
+        "port": "31037",
+        "flows": 4
+      },
+      {
+        "host": "147.32.84.165",
+        "remote": "161.200.133.204",
+        "proto": "udp",
+        "port": "32234",
+        "flows": 4
+      },
+      {
+        "host": "147.32.84.191",
+        "remote": "93.103.254.175",
+        "proto": "udp",
+        "port": "29676",
+        "flows": 4
+      }
+    ],
+    "host_details": [
+      {
+        "host": "147.32.84.165",
+        "botnet_flows": 824,
+        "cc_flows": 17,
+        "cc_remotes": [
+          "161.200.133.204",
+          "222.160.227.154",
+          "91.188.37.153",
+          "95.65.17.47"
+        ],
+        "cc_remotes_found": [
+          "161.200.133.204",
+          "222.160.227.154",
+          "91.188.37.153",
+          "95.65.17.47"
+        ],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "pair-a-pair"
+        ],
+        "volume_rank": 12,
+        "volume_flows": 2707,
+        "delay_s": null
+      },
+      {
+        "host": "147.32.84.191",
+        "botnet_flows": 770,
+        "cc_flows": 4,
+        "cc_remotes": [
+          "93.103.254.175"
+        ],
+        "cc_remotes_found": [
+          "93.103.254.175"
+        ],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "pair-a-pair"
+        ],
+        "volume_rank": 17,
+        "volume_flows": 1943,
+        "delay_s": null
+      },
+      {
+        "host": "147.32.84.192",
+        "botnet_flows": 574,
+        "cc_flows": 4,
+        "cc_remotes": [
+          "69.104.66.134"
+        ],
+        "cc_remotes_found": [
+          "69.104.66.134"
+        ],
+        "cc_remotes_found_direct": [],
+        "rules": [
+          "pair-a-pair"
+        ],
+        "volume_rank": 21,
+        "volume_flows": 1738,
+        "delay_s": null
+      }
+    ],
+    "beacon_examples": [
+      {
+        "host": "147.32.84.230",
+        "remote": "192.168.88.210",
+        "proto": "udp",
+        "port": "427",
+        "flows": 14,
+        "cv": 0.002,
+        "period_s": 304.0,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "192.168.1.101",
+        "proto": "udp",
+        "port": "427",
+        "flows": 11,
+        "cv": 0.076,
+        "period_s": 406.7,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.5",
+        "remote": "192.168.163.1",
+        "proto": "tcp",
+        "port": "34571",
+        "flows": 11,
+        "cv": 0.0,
+        "period_s": 379.3,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.5",
+        "remote": "192.168.174.1",
+        "proto": "tcp",
+        "port": "34571",
+        "flows": 11,
+        "cv": 0.0,
+        "period_s": 379.3,
+        "rule": "beacon",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.85.26",
+        "remote": "83.208.169.216",
+        "proto": "tcp",
+        "port": "52042",
+        "flows": 6,
+        "cv": 0.262,
+        "period_s": 114.0,
+        "rule": "beacon",
+        "is_c2": false
+      }
+    ],
+    "dedicated_examples": [
+      {
+        "host": "147.32.84.59",
+        "remote": "76.13.114.90",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 2159,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "188.138.84.239",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 1368,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "87.98.230.229",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 901,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "80.239.207.156",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 362,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.20",
+        "remote": "193.93.174.21",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 361,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.89",
+        "remote": "90.183.101.168",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 294,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.86.114",
+        "remote": "194.79.52.12",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 242,
+        "rule": "canal dedie",
+        "is_c2": false
+      },
+      {
+        "host": "147.32.84.59",
+        "remote": "86.63.194.248",
+        "proto": "tcp",
+        "port": "80",
+        "flows": 230,
+        "rule": "canal dedie",
+        "is_c2": false
+      }
+    ],
+    "dedicated_hits": [],
+    "dedicated_top_hosts": [
+      {
+        "host": "147.32.84.59",
+        "channels": 25,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.26",
+        "channels": 18,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.94",
+        "channels": 15,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.122",
+        "channels": 5,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.20",
+        "channels": 4,
+        "infected": false
+      },
+      {
+        "host": "147.32.86.5",
+        "channels": 2,
+        "infected": false
+      }
+    ],
+    "flood": {
+      "147.32.86.155": [
+        {
+          "remote": "147.32.80.9",
+          "flows": 166
+        }
+      ],
+      "147.32.84.59": [
+        {
+          "remote": "147.32.80.9",
+          "flows": 141
+        }
+      ],
+      "147.32.87.249": [
+        {
+          "remote": "147.32.87.13",
+          "flows": 145
+        },
+        {
+          "remote": "147.32.87.11",
+          "flows": 140
+        }
+      ]
+    },
+    "scan_examples": {
+      "147.32.84.59": [
+        {
+          "proto": "udp",
+          "port": "51413",
+          "destinations": 313,
+          "flows": 369
+        },
+        {
+          "proto": "udp",
+          "port": "16881",
+          "destinations": 76,
+          "flows": 85
+        },
+        {
+          "proto": "udp",
+          "port": "6881",
+          "destinations": 154,
+          "flows": 172
+        }
+      ]
+    },
+    "p2p": {
+      "147.32.84.59": [
+        {
+          "port": "63550",
+          "peers": 771
+        },
+        {
+          "port": "8500",
+          "peers": 781
+        },
+        {
+          "port": "22602",
+          "peers": 754
+        },
+        {
+          "port": "19307",
+          "peers": 208
+        },
+        {
+          "port": "19299",
+          "peers": 408
+        },
+        {
+          "port": "19319",
+          "peers": 197
+        },
+        {
+          "port": "19320",
+          "peers": 398
+        },
+        {
+          "port": "19346",
+          "peers": 527
+        },
+        {
+          "port": "19362",
+          "peers": 388
+        }
+      ],
+      "147.32.84.94": [
+        {
+          "port": "7103",
+          "peers": 142
+        }
+      ],
+      "147.32.84.165": [
+        {
+          "port": "7600",
+          "peers": 366
+        },
+        {
+          "port": "32234",
+          "peers": 1451
+        }
+      ],
+      "147.32.84.184": [
+        {
+          "port": "59371",
+          "peers": 105
+        }
+      ],
+      "147.32.85.118": [
+        {
+          "port": "19498",
+          "peers": 79
+        }
+      ],
+      "147.32.87.220": [
+        {
+          "port": "64719",
+          "peers": 133
+        }
+      ],
+      "147.32.86.114": [
+        {
+          "port": "51546",
+          "peers": 70
+        }
+      ],
+      "147.32.86.44": [
+        {
+          "port": "10966",
+          "peers": 33
+        }
+      ],
+      "147.32.85.56": [
+        {
+          "port": "44076",
+          "peers": 145
+        }
+      ],
+      "147.32.84.230": [
+        {
+          "port": "14972",
+          "peers": 54
+        }
+      ],
+      "147.32.86.58": [
+        {
+          "port": "48784",
+          "peers": 87
+        }
+      ],
+      "147.32.86.179": [
+        {
+          "port": "58675",
+          "peers": 48
+        }
+      ],
+      "147.32.85.2": [
+        {
+          "port": "31604",
+          "peers": 204
+        }
+      ],
+      "147.32.86.165": [
+        {
+          "port": "12114",
+          "peers": 251
+        }
+      ],
+      "147.32.86.24": [
+        {
+          "port": "31002",
+          "peers": 116
+        }
+      ],
+      "147.32.85.26": [
+        {
+          "port": "60764",
+          "peers": 61
+        }
+      ],
+      "147.32.86.140": [
+        {
+          "port": "31629",
+          "peers": 46
+        }
+      ],
+      "147.32.84.191": [
+        {
+          "port": "29676",
+          "peers": 835
+        },
+        {
+          "port": "7600",
+          "peers": 291
+        }
+      ],
+      "147.32.84.192": [
+        {
+          "port": "7600",
+          "peers": 262
+        },
+        {
+          "port": "31037",
+          "peers": 856
+        }
+      ]
+    },
+    "fp_examples": [
+      {
+        "host": "147.32.84.105",
+        "flows": 38,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.123",
+        "flows": 680,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.164",
+        "flows": 1090,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.170",
+        "flows": 4367,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.184",
+        "flows": 1313,
+        "rules": [
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      },
+      {
+        "host": "147.32.84.189",
+        "flows": 1297,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.194",
+        "flows": 636,
+        "rules": [
+          "canal dedie"
+        ]
+      },
+      {
+        "host": "147.32.84.230",
+        "flows": 914,
+        "rules": [
+          "beacon",
+          "canal dedie",
+          "pair-a-pair"
+        ]
+      }
+    ],
+    "top_volume": [
+      {
+        "host": "147.32.84.229",
+        "flows": 80419,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.59",
+        "flows": 59890,
+        "infected": false
+      },
+      {
+        "host": "147.32.84.138",
+        "flows": 54907,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.25",
+        "flows": 11754,
+        "infected": false
+      },
+      {
+        "host": "147.32.85.34",
+        "flows": 6352,
+        "infected": false
+      }
+    ],
+    "evaluation_units": {
+      "host": "Hote interne du prefixe 147.32.0.0/16 observe dans la capture.",
+      "host_positive": "L'hote apparait dans au moins un flux From-Botnet.",
+      "host_predicted": "L'hote declenche au moins une des cinq regles.",
+      "c2_channel": "Couple (hote interne, destination) d'un flux sortant, ou couple present dans un libelle -CC.",
+      "c2_positive": "Le couple apparait dans un flux From-Botnet dont le libelle contient -CC.",
+      "c2_predicted": "Le couple est retenu par le beacon ou par le canal dedie. Le pair-a-pair et le flood ICMP ne comptent pas.",
+      "c2_destination": "Adresse de destination, tous hotes confondus. Mesure secondaire : un vrai C2 vu depuis le mauvais hote compterait encore."
+    },
+    "host_confusion": {
+      "tp": 3,
+      "fp": 39,
+      "tn": 710,
+      "fn": 0,
+      "precision": 0.0714,
+      "recall": 1.0,
+      "specificity": 0.9479,
+      "f1": 0.1333,
+      "accuracy": 0.9481,
+      "universe": 752,
+      "missed": []
+    },
+    "c2_confusion": {
+      "tp": 0,
+      "fp": 94,
+      "tn": 42639,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9978,
+      "f1": 0.0,
+      "accuracy": 0.9977,
+      "universe": 42739,
+      "missed": [
+        {
+          "host": "147.32.84.165",
+          "remote": "161.200.133.204",
+          "flows": 4
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "222.160.227.154",
+          "flows": 5
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "91.188.37.153",
+          "flows": 4
+        },
+        {
+          "host": "147.32.84.165",
+          "remote": "95.65.17.47",
+          "flows": 4
+        },
+        {
+          "host": "147.32.84.191",
+          "remote": "93.103.254.175",
+          "flows": 4
+        },
+        {
+          "host": "147.32.84.192",
+          "remote": "69.104.66.134",
+          "flows": 4
+        }
+      ]
+    },
+    "c2_destination_confusion": {
+      "tp": 0,
+      "fp": 94,
+      "tn": 37186,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9975,
+      "f1": 0.0,
+      "accuracy": 0.9973,
+      "universe": 37286,
+      "missed": [
+        "161.200.133.204",
+        "222.160.227.154",
+        "69.104.66.134",
+        "91.188.37.153",
+        "93.103.254.175",
+        "95.65.17.47"
+      ]
+    },
+    "rules": {
+      "beacon": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 0,
+          "fp": 4,
+          "tn": 745,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9947,
+          "f1": 0.0,
+          "accuracy": 0.9907,
+          "universe": 752,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 5,
+          "tn": 42728,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9999,
+          "f1": 0.0,
+          "accuracy": 0.9997,
+          "universe": 42739,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "161.200.133.204",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "222.160.227.154",
+              "flows": 5
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "91.188.37.153",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "95.65.17.47",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.191",
+              "remote": "93.103.254.175",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.192",
+              "remote": "69.104.66.134",
+              "flows": 4
+            }
+          ]
+        }
+      },
+      "canal_dedie": {
+        "identifies_c2": true,
+        "host": {
+          "tp": 0,
+          "fp": 29,
+          "tn": 720,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9613,
+          "f1": 0.0,
+          "accuracy": 0.9574,
+          "universe": 752,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": {
+          "tp": 0,
+          "fp": 94,
+          "tn": 42639,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9978,
+          "f1": 0.0,
+          "accuracy": 0.9977,
+          "universe": 42739,
+          "missed": [
+            {
+              "host": "147.32.84.165",
+              "remote": "161.200.133.204",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "222.160.227.154",
+              "flows": 5
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "91.188.37.153",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.165",
+              "remote": "95.65.17.47",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.191",
+              "remote": "93.103.254.175",
+              "flows": 4
+            },
+            {
+              "host": "147.32.84.192",
+              "remote": "69.104.66.134",
+              "flows": 4
+            }
+          ]
+        }
+      },
+      "pair_a_pair": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 3,
+          "fp": 16,
+          "tn": 733,
+          "fn": 0,
+          "precision": 0.1579,
+          "recall": 1.0,
+          "specificity": 0.9786,
+          "f1": 0.2727,
+          "accuracy": 0.9787,
+          "universe": 752,
+          "missed": []
+        },
+        "c2_channel": null
+      },
+      "flood_icmp": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 746,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.996,
+          "f1": 0.0,
+          "accuracy": 0.992,
+          "universe": 752,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": null
+      },
+      "scan": {
+        "identifies_c2": false,
+        "host": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 748,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.9987,
+          "f1": 0.0,
+          "accuracy": 0.9947,
+          "universe": 752,
+          "missed": [
+            "147.32.84.165",
+            "147.32.84.191",
+            "147.32.84.192"
+          ]
+        },
+        "c2_channel": null
+      }
+    },
+    "sensitivity": {
+      "note": "Un seul seuil varie a la fois. Les autres conditions restent celles du dispositif evalue. Mesure sur les memes scenarios : ce n'est pas une validation independante, et aucun seuil n'est retenu d'apres ce balayage.",
+      "beacon_cv": [
+        {
+          "cv_max": 0.2,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.3,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.4,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.5,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.6,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 14,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "cv_max": 0.8,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 27,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_web_min_flows": [
+        {
+          "web_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 35,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 169,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 31,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 108,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 30,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 94,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 50,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 24,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 78,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "web_min_flows": 100,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 16,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 65,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "dedicated_other_min_flows": [
+        {
+          "other_min_flows": 4,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 30,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 155,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 6,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 94,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 10,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 26,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 67,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "other_min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 23,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "p2p_min_peers": [
+        {
+          "min_peers": 10,
+          "current": false,
+          "host": {
+            "tp": 3,
+            "fp": 18,
+            "fn": 0,
+            "precision": 0.1429,
+            "recall": 1.0,
+            "f1": 0.25
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 30,
+          "current": true,
+          "host": {
+            "tp": 3,
+            "fp": 16,
+            "fn": 0,
+            "precision": 0.1579,
+            "recall": 1.0,
+            "f1": 0.2727
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 50,
+          "current": false,
+          "host": {
+            "tp": 3,
+            "fp": 13,
+            "fn": 0,
+            "precision": 0.1875,
+            "recall": 1.0,
+            "f1": 0.3158
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 100,
+          "current": false,
+          "host": {
+            "tp": 3,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.2727,
+            "recall": 1.0,
+            "f1": 0.4286
+          },
+          "c2_channel": null
+        },
+        {
+          "min_peers": 200,
+          "current": false,
+          "host": {
+            "tp": 3,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667
+          },
+          "c2_channel": null
+        }
+      ],
+      "icmp_min_flows": [
+        {
+          "min_flows": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 40,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 80,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 200,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        },
+        {
+          "min_flows": 500,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null
+          },
+          "c2_channel": null
+        }
+      ],
+      "scan_min_destinations": [
+        {
+          "min_destinations": 20,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 40,
+          "current": true,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        },
+        {
+          "min_destinations": 80,
+          "current": false,
+          "host": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "c2_channel": null
+        }
+      ]
+    },
+    "metrics": {
+      "infected_hosts": 3,
+      "alerted_hosts": 42,
+      "c2_alerted_hosts": 41,
+      "host_recall": 1.0,
+      "host_precision": 0.0714,
+      "c2_host_recall": 1.0,
+      "c2_host_precision": 0.0732,
+      "c2_channel_recall": 1.0,
+      "c2_channel_recall_direct": 0.0,
+      "c2_channel_precision": 0.0006,
+      "c2_direct_precision": 0.0,
+      "c2_flow_recall_direct": 0.0,
+      "false_positive_hosts": 39,
+      "false_positive_c2_hosts": 38,
+      "beacon_pairs": 5,
+      "dedicated_pairs": 94,
+      "dedicated_hosts": 29,
+      "rejected_web_beacon_hosts": 12,
+      "rejected_rare_hosts": 9,
+      "p2p_pairs": 9719,
+      "p2p_hosts": 19,
+      "scan_hosts": 1,
+      "flood_hosts": 3,
+      "beacon_hosts": 4,
+      "beacon_web_hosts": 12,
+      "rare_hosts": 9
+    }
+  }
+]
