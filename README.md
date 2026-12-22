@@ -2,8 +2,6 @@
 
 Audit du sujet 5 : le dispositif réseau d'ALPHANET peut-il identifier un hôte compromis qui communique avec un serveur de commande (C2) ?
 
-Binôme : AIT-IDIR Abdelkhalek et BOULAHBACH Zineb.
-
 ## Installation
 
 Python 3.11 ou plus récent. Le calcul des métriques n'utilise que la bibliothèque standard. Les graphiques demandent Matplotlib.
